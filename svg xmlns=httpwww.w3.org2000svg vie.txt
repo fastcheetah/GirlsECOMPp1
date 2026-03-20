@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- A modern purple-to-pink gradient -->
+    <linearGradient id="modernGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7F00FF;stop-opacity:1" /> <!-- Violet -->
+      <stop offset="100%" style="stop-color:#E100FF;stop-opacity:1" /> <!-- Magenta -->
+    </linearGradient>
+  </defs>
+
+  <!-- 
+    The main shape: 
+    A stylized heart base that flows upward into a star point at the top.
+    Created with a single, clean, thick stroke.
+  -->
+  <path d="M 50 90 
+           C 20 70, 5 50, 5 35 
+           C 5 20, 15 10, 30 10 
+           C 40 10, 45 18, 50 25 
+           L 50 5 <!-- The upward point -->
+           L 50 25
+           C 55 18, 60 10, 70 10 
+           C 85 10, 95 20, 95 35 
+           C 95 50, 80 70, 50 90 Z" 
+        fill="none" 
+        stroke="url(#modernGrad)" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+        
+  <!-- The Star "Crown" floating just above the point -->
+  <path d="M 50 2 L 53 12 L 63 12 L 55 19 L 58 29 L 50 23 L 42 29 L 45 19 L 37 12 L 47 12 Z"
+        fill="url(#modernGrad)"/>
+</svg>
